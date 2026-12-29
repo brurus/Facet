@@ -144,4 +144,4 @@ for rel, old, new, expect in EDITS:
 
 print("\n补丁阶段完成，继续编译 arm64e IPA/TIPA。")
 
-# brurus arm64e build v2
+# brurus arm64e build v3
