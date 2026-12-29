@@ -5,7 +5,7 @@ on:
       ref:
         description: "Source ref to checkout"
         type: string
-        default: "v0.4.0"
+        default: "main"
 permissions:
   contents: read
 
